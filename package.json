@@ -56,7 +56,7 @@
     "d3-shape": "^2.0.0",
     "dynamic-time-warping": "^1.0.0",
     "js-levenshtein": "^1.1.6",
-    "react-native": "^0.63.3",
+    "react-native": "^0.88.1",
     "victory": "^35.3.5"
   }
 }
